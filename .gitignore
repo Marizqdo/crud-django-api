@@ -1,0 +1,25 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+venv/
+env/
+ENV/
+.Python
+
+# Django
+*.sqlite3
+*.log
+*.pot
+*.py[cod]
+*.swp
+*.DS_Store
+*.env
+
+# Byte-compiled / C extensions
+*.so
+
+# IDEs
+.vscode/
+.idea/
